@@ -89,7 +89,7 @@
 		<rule type="Marker" Number="60" Name="Digitale Terrestre Napoli" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Napoli.zip" Date="23082026"/>
 		<rule type="Marker" Number="61" Name="Digitale Terrestre Nocera Inferiore (SA)" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Nocera%20Inferiore%20(SA).zip" Date="18092025"/>
 		<rule type="Marker" Number="62" Name="Digitale Terrestre Novara" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Novara.zip" Date="03122026"/>
-		<rule type="Marker" Number="63" Name="Digitale Terrestre Palermo" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Palermo.zip" Date="18102026"/>
+		<rule type="Marker" Number="63" Name="Digitale Terrestre Palermo" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Palermo.zip" Date="21122026"/>
 		<rule type="Marker" Number="64" Name="Digitale Terrestre Parabita (LE)" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Parabita%20(LE).zip" Date="16092026"/>
 		<rule type="Marker" Number="65" Name="Digitale Terrestre Partinico" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Partinico.zip" Date="11042026"/>
 		<rule type="Marker" Number="66" Name="Digitale Terrestre Pescara" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Pescara.zip" Date="22102026"/>
@@ -134,6 +134,6 @@
 		<rule type="Marker" Number="105" Name="Digitale Terrestre Viterbo" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Viterbo.zip" Date="11032026"/>
 		<rule type="Marker" Number="106" Name="Digitale Terrestre VittorioVeneto(TV)" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20VittorioVeneto%20(TV).zip" Date="03022026"/>
 		<rule type="Marker" Number="107" Name="Digitale Terrestre Voghera (PV)" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Voghera%20(PV).zip" Date="27062025"/>
-		<rule type="Marker" Number="108" Name="Digitale Terrestre Zafferana Etnea" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Zafferana%20Etnea.zip" Date="22062026"/>
+		<rule type="Marker" Number="108" Name="Digitale Terrestre Zafferana Etnea" Link="https://gioppygio.it/liste-dtt/Digitale%20Terrestre%20Zafferana%20Etnea.zip" Date="21122026"/>
 	</ruleset>
 </rules>
